@@ -6,5 +6,5 @@ The main CSS file can be found at `css/main.css`. All CSS files are in the `css`
 The main JavaScript file can be found at `js/main.js`. All other JS files, including the (very important) `fileParse.js`, can be found in the `js` directory.
 
 Project status:
- - Just started! All of the files are WIPs.
+ - Just started! All files are WIPs.
  - Currently, I am focusing development on `js/fileParse.js`.
